@@ -1,0 +1,36 @@
+Payment Reference,Payee Name,Amount,Payment Date,Description
+IMP-0001,Anaya Dummett,74870.00,28-07-2026,Transport
+IMP-0002,Anaya Dummett,68063.00,28-08-2026,Printing
+IMP-0003,Meera Mockani,25703.00,26-09-2026,Printing
+IMP-0004,Anaya Dummett,84059.00,20-10-2026,Consulting fee
+IMP-0005,Diya Demoson,60035.00,10-11-2026,Consulting fee
+IMP-0006,Diya Demoson,72107.00,26-12-2026,Office supplies
+IMP-0007,Tara Pretend,53425.00,15-07-2026,Printing
+IMP-0008,Dev Imagin,22143.00,20-08-2026,Office supplies
+IMP-0009,Neel Specimen,9779.00,02-09-2026,Office supplies
+IMP-0010,Meera Mockani,33211.00,20-10-2026,Office supplies
+IMP-0011,Anaya Dummett,44267.00,15-11-2026,Printing
+IMP-0012,Meera Mockani,69542.00,08-12-2026,Maintenance
+IMP-0013,Anaya Dummett,2102.00,22-07-2026,Office supplies
+IMP-0014,Anaya Dummett,37959.00,14-08-2026,Printing
+IMP-0015,Diya Demoson,34791.00,11-09-2026,Consulting fee
+IMP-0016,Neel Specimen,39385.00,01-10-2026,Office supplies
+IMP-0017,Tara Pretend,15646.00,13-11-2026,Office supplies
+IMP-0018,Rohan Fictor,52161.00,03-12-2026,Office supplies
+IMP-0019,Dev Imagin,1571.00,07-07-2026,Consulting fee
+IMP-0020,Aarav Testwala,63102.00,13-08-2026,Transport
+IMP-0021,Vivaan Placer,11073.00,19-09-2026,Consulting fee
+IMP-0022,Dev Imagin,36860.00,11-10-2026,Office supplies
+IMP-0023,Rohan Fictor,45092.00,01-11-2026,Transport
+IMP-0024,Diya Demoson,19141.00,08-12-2026,Office supplies
+IMP-0025,Aarav Testwala,9350.00,15-07-2026,Transport
+IMP-0026,Kabir Samplekar,74807.00,07-08-2026,Transport
+IMP-0027,Neel Specimen,26493.00,24-09-2026,Consulting fee
+IMP-0028,Vivaan Placer,51799.00,04-10-2026,Transport
+IMP-0029,Vivaan Placer,29400.00,01-11-2026,Maintenance
+IMP-0030,Tara Pretend,41364.00,01-12-2026,Consulting fee
+IMP-0031,,2500.00,05-12-2026,Missing payee
+IMP-0032,Diya Demoson,abc,06-12-2026,Non-numeric amount
+IMP-0033,Neel Specimen,-900,07-12-2026,Negative amount
+IMP-0034,Tara Pretend,1200.00,31-02-2026,Impossible date
+IMP-0001,Dev Imagin,3100.00,08-12-2026,Duplicate reference
